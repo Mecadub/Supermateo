@@ -1,0 +1,15 @@
+
+└── sounds/              ← NOUVEAU DOSSIER
+    ├── music/
+    │   ├── menu.ogg           (écran d'accueil)
+    │   ├── level_1-5.ogg      (niveaux normaux)
+    │   ├── level_6-10.ogg     (niveaux avec cape)
+    │   └── victory.ogg        (écran final)
+    └── sfx/
+        ├── jump.ogg           (saut simple)
+        ├── double_jump.ogg    (double saut)
+        ├── land.ogg           (atterrissage)
+        ├── walk.ogg           (pas - court pour loop)
+        ├── glide.ogg          (planage - pour loop)
+        ├── letter_collect.ogg (collecte lettre)
+        └── death.ogg          (chute/mort)
